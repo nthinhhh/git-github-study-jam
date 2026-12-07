@@ -138,3 +138,98 @@ h2.label{
   .profile{grid-template-columns:1fr}
   .avatar{width:100%;max-width:220px}
 }
+
+
+/* Contact page - Week 3 */
+
+.contact-section {
+  max-width: 600px;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 12px;
+  padding: clamp(24px, 5vw, 48px);
+  box-shadow: 0 2px 12px rgba(11, 26, 63, .08);
+}
+
+.contact-section h1 {
+  color: var(--navy);
+  font-size: clamp(28px, 4vw, 36px);
+  font-weight: 800;
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.contact-section h1::after {
+  content: "";
+  display: block;
+  width: 50px;
+  height: 4px;
+  margin: 12px auto 0;
+  border-radius: 4px;
+  background: var(--orange);
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.contact-field {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.contact-field label {
+  color: var(--navy);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.contact-field input,
+.contact-field textarea {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid #d5dae8;
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--ink);
+  font: inherit;
+  outline: none;
+  transition: border-color .2s;
+}
+
+.contact-field input:focus,
+.contact-field textarea:focus {
+  border-color: var(--orange);
+  box-shadow: 0 0 0 2px rgba(242, 106, 46, .15);
+}
+
+.contact-field textarea {
+  min-height: 150px;
+  resize: vertical;
+}
+
+.contact-submit {
+  padding: 14px 24px;
+  background: var(--orange);
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background .2s;
+}
+
+.contact-submit:hover {
+  background: #d95620;
+}
+
+#contact-message {
+  color: var(--navy);
+  font-size: 14px;
+  line-height: 1.6;
+  text-align: center;
+}
