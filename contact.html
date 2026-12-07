@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="vi">
 <head>
@@ -10,15 +11,52 @@
 </head>
 <body>
   <header class="header">
-    <a href="index.html"><img class="logo" src="assets/logo.jpg" alt="HCM-UTE DSC"></a>
+    <a href="index.html">
+      <img class="logo" src="assets/logo.jpg" alt="HCM-UTE DSC">
+    </a>
     <nav class="nav">
       <a href="index.html">Trang chủ</a>
       <a href="about.html">Về chúng tôi</a>
       <a href="contact.html" class="active">Liên hệ</a>
     </nav>
   </header>
+
   <main>
-    <section class="placeholder"><h1>Liên hệ</h1><p>Nội dung đang được cập nhật.</p></section>
+    <section class="contact-section">
+      <h1>Liên hệ</h1>
+
+      <form class="contact-form"
+            onsubmit="event.preventDefault(); document.getElementById('contact-message').textContent = 'Đã nhập thông tin thành công. Đây là form minh họa, nội dung chưa được gửi đến máy chủ.';">
+
+        <div class="contact-field">
+          <label for="contact-name">Tên</label>
+          <input
+            type="text"
+            id="contact-name"
+            name="name"
+            placeholder="Nhập tên của bạn"
+            required
+          >
+        </div>
+
+        <div class="contact-field">
+          <label for="contact-content">Nội dung</label>
+          <textarea
+            id="contact-content"
+            name="content"
+            rows="5"
+            placeholder="Nhập nội dung liên hệ..."
+            required
+          ></textarea>
+        </div>
+
+        <button type="submit" class="contact-submit">
+          Gửi
+        </button>
+
+        <p id="contact-message" role="status"></p>
+      </form>
+    </section>
   </main>
 </body>
 </html>
